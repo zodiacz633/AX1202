@@ -1,58 +1,10 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>기획문서</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f1f5f9;
-            text-align: center;
-            padding: 50px 20px;
-            color: #1e293b;
-        }
-        .card {
-            max-width: 600px;
-            margin: auto;
-            padding: 40px 20px;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px #00000010;
-        }
-        .btn {
-            display: block;
-            padding: 16px;
-            margin: 15px;
-            background: #155e75;
-            color: white;
-            text-decoration: none;
-            border-radius: 10px;
-            transition: 0.2s;
-        }
-        .btn:hover {
-            background: #0891b2;
-            transform: translateY(-3px);
-        }
-        .home {
-            background: #475569;
-        }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>📋 기획문서</h1>
-        <p>Planning Document</p>
-        <a class="btn"
-           href="https://github.com/zodiacz633/AX1202/blob/main/writing-block.md"
-           target="_blank"
-           rel="noopener noreferrer">
-           📄 기획문서 MD 열기
-        </a>
-        <a class="btn home" href="index.html">
-           🏠 메인 페이지 돌아가기
-        </a>
-    </div>
-</body>
-</html>
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>기획문서 MD | YJ. CONTROL</title>
+<style>
+:root{color-scheme:light;--navy:#142c40;--accent:#087e91;--bg:#eef3f7;--paper:#fff;--text:#223446;--muted:#607488;--line:#dce5ec}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 system-ui,-apple-system,'Malgun Gothic',sans-serif}header{background:var(--navy);color:white;padding:18px 5%}.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.brand{font-weight:800;letter-spacing:.08em}a{color:var(--accent)}header a{color:white;text-decoration:none}main{max-width:1100px;margin:30px auto;padding:0 20px}.intro{margin-bottom:20px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.15em;color:var(--accent)}.intro h1{font-size:clamp(26px,4vw,40px);margin:4px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--paper);color:var(--text);padding:9px 15px;border-radius:8px;text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:.15s}.btn:hover{border-color:var(--accent);color:var(--accent)}.btn:active{transform:scale(.97)}.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{color:white;filter:brightness(.9)}article{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,5vw,48px);box-shadow:0 8px 30px #142c4008;overflow-wrap:anywhere}article h1{font-size:clamp(23px,3vw,32px);line-height:1.4;margin:0 0 20px}article h2{font-size:22px;margin:34px 0 12px;border-bottom:1px solid var(--line);padding-bottom:9px;color:var(--navy)}article h3{font-size:18px}article p{margin:12px 0}article table{border-collapse:collapse;width:100%;font-size:14px}article th,article td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}article th{background:var(--navy);color:white}article tr:nth-child(even){background:#f5f8fa}.tablewrap{overflow-x:auto;margin:16px 0}article blockquote{border-left:4px solid var(--accent);background:#edf7f8;margin:16px 0;padding:8px 18px}article pre{white-space:pre-wrap;background:#f1f5f9;padding:14px;border-radius:8px}article img{max-width:100%}footer{text-align:center;color:var(--muted);font-size:13px;padding:28px}#status{font-size:13px;color:var(--muted);margin:10px 0}button:focus-visible,a:focus-visible{outline:3px solid #2dd4bf;outline-offset:3px}@media(max-width:600px){main{margin:18px auto;padding:0 12px}article th,article td{padding:7px;font-size:13px}.btn{flex:1;text-align:center}}@media print{header,.intro,footer,#status{display:none}body{background:white}main{margin:0;padding:0;max-width:none}article{border:0;box-shadow:none;padding:0}article h2{break-after:avoid}tr{break-inside:avoid}article th{color:#111;background:#eee}}
+</style></head><body><header><div class="bar"><a class="brand" href="index.html">YJ. CONTROL</a><a href="index.html">← 포트폴리오 홈</a></div></header><main><section class="intro"><div class="eyebrow">01 / PLANNING DOCUMENT</div><h1>기획문서 MD</h1><div class="actions"><a class="btn primary" href="https://github.com/zodiacz633/AX1202/blob/main/writing-block.md" target="_blank" rel="noopener noreferrer">GitHub 원본 ↗</a><button class="btn" id="reload">↻ 문서 새로고침</button><button class="btn" onclick="window.print()">인쇄 / PDF 저장</button></div><div id="status" role="status">문서를 불러오는 중입니다.</div></section><article id="doc" aria-label="기획문서" aria-busy="true"></article></main><footer>YJ. CONTROL · Project Portfolio</footer>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script><script>
+const doc=document.getElementById('doc'),status=document.getElementById('status'),reload=document.getElementById('reload');
+const raw='https://raw.githubusercontent.com/zodiacz633/AX1202/main/writing-block.md';
+async function load(){reload.disabled=true;doc.setAttribute('aria-busy','true');status.textContent='문서를 불러오는 중입니다.';try{let md;for(const url of [raw,'https://zodiacz633.github.io/AX1202/writing-block.md']){try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(r.status);md=await r.text();if(/^\s*<!doctype html/i.test(md)){md=undefined;continue}break}catch(e){}}if(md===undefined)throw Error('문서 로드 실패');if(window.marked&&window.DOMPurify){doc.innerHTML=DOMPurify.sanitize(marked.parse(md,{gfm:true,breaks:false}));doc.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='tablewrap';t.before(w);w.append(t)});status.textContent='writing-block.md · GitHub 최신 문서 불러오기 완료';}else{const pre=document.createElement('pre');pre.textContent=md;doc.replaceChildren(pre);status.textContent='문서 원문 표시 중 (Markdown 변환 라이브러리 연결 실패)';}}catch(e){doc.textContent='문서를 불러오지 못했습니다. 인터넷 연결을 확인하거나 위 GitHub 원본 버튼을 이용하세요.';status.textContent='문서 연결 오류';}finally{reload.disabled=false;doc.setAttribute('aria-busy','false')}}reload.addEventListener('click',load);load();
+</script></body></html>
